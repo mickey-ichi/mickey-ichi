@@ -1,6 +1,6 @@
 # Hi, I'm Hung (mickey-ichi) 👋
 
-**Full-stack TypeScript developer in Hanoi, building the bridges between AI agents and the tools real teams use.**
+**I build safe AI agent tooling for real team workflows.**
 
 AI agents like Claude, Codex and Cursor can reason through almost anything — but the work itself lives in ticket
 trackers, spreadsheets and customer portals they can't reach, and what they write still has to reach people safely. I
